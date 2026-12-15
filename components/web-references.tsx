@@ -32,7 +32,7 @@ export default function WebReferences({
 							.slice(0, 6)
 							.map((item: any, index: number) => (
 								<div
-									key={`SearchResults`}
+									key={item.url}
 									className="bg-white border border-neutral-400 backdrop-blur-md rounded-xl bg-opacity-30 w-96 flex flex-col gap-4 p-2"
 								>
 									<a
